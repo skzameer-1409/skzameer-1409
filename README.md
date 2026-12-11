@@ -70,15 +70,13 @@ Check out my latest commits and contributions:
 "View GitHub contribution activity" (https://github.com/skzameer-1409?tab=overview)
 
 ---
-
 🤝 Connect With Me
 
-<p>
+<p align="left">
   <a href="https://github.com/skzameer-1409">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=34D399" />
   </a>
-</p>---
-
-<p align="center">
-  <i>Learning. Building. Experimenting. Improving.</i>
+  <a href="https://www.linkedin.com/in/abdul-zameer-shaik-8050a73ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=34D399" />
+  </a>
 </p>
