@@ -51,17 +51,25 @@ A browser-based game with two-player and AI gameplay.
 ---
 
 📊 GitHub Statistics
+---
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=skzameer-1409&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skzameer-1409&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=C9D1D9" />
-</p>---
+📊 GitHub Statistics
+
+<p align="left">
+  <img src="https://img.shields.io/github/followers/skzameer-1409?style=for-the-badge&color=34D399&label=Followers" />
+  <img src="https://img.shields.io/github/stars/skzameer-1409?style=for-the-badge&color=34D399&label=Stars" />
+  <img src="https://img.shields.io/github/repos/skzameer-1409?style=for-the-badge&color=34D399&label=Repositories" />
+</p>"View my GitHub repositories" (https://github.com/skzameer-1409?tab=repositories)
+
+---
 
 📈 Contribution Activity
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=skzameer-1409&bg_color=0D1117&color=34D399&line=34D399&point=FFFFFF&area=true&hide_border=true" />
-</p>---
+Check out my latest commits and contributions:
+
+"View GitHub contribution activity" (https://github.com/skzameer-1409?tab=overview)
+
+---
 
 🤝 Connect With Me
 
